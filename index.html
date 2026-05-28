@@ -5,8 +5,55 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TaskFlow</title>
     <link rel="stylesheet" href="./src/output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 </head>
-<body>
-    
+<body class="bg-[#0B1326]">
+    <header class="flex max-w-400 m-auto justify-around p-5 items-center">
+        <h1 class="text-3xl font-bold text-[#ADC6FF]">ToDo List</h1>
+        <nav class="flex items-center gap-5">
+            <i class="fa-solid fa-gear text-white text-[18px]"></i>
+            <i class="fa-solid fa-circle-user text-white text-[18px]"></i>
+        </nav>
+    </header>
+
+    <section class="flex max-w-170 m-auto flex-col gap-10 lg:my-15 p-5">
+        <div class="flex flex-col gap-2">
+            <h3 class="text-4xl font-semibold text-[#ADC6FF]">Tasks</h3>
+            <p class="text-[#C2C6D6]">Stay focused, be productive</p>
+        </div>
+        
+        <div class="flex justify-between items-center py-3 px-6 bg-[#162132] rounded-2xl border border-[#283142]">
+            <div class="flex items-center gap-5 w-[80%]">
+                <i class="fa-solid fa-plus text-white"></i>
+                <input class="placeholder:text-[#6C7384] w-[70%] lg:w-full text-[18px] font-medium outline-none text-white" placeholder="Add a new task..." type="text">
+            </div>
+            <button class="bg-[#ADC6FF] rounded-xl py-3 px-6 hover:cursor-pointer">Add</button>
+        </div>
+        
+        <div class="w-ful rounded-full h-2 bg-[#171F33]">
+            <div class="bg-[#BFC0FE] h-full w-[0%] rounded-full"></div>
+        </div>
+
+        <div class="flex flex-col gap-3 w-full font-[Geist]">
+            
+            <div class="flex items-center p-6 bg-[#162132] border border-[#283142] rounded-2xl justify-between"> 
+                <div class="flex gap-4 items-center">
+                    <input class="w-5 h-5 accent-[#ADC6FF]" type="checkbox">
+                    <p class="text-[#DAE2FD] text-[18px]">task</p>
+                </div>
+                <i class="fa-solid fa-trash-can text-white text-[18px]"></i>
+            </div>
+
+        </div>
+
+        <div class="flex justify-between items-center text-[18px] font-[Geist] lg:mt-5">
+            <p class="text-white">0 Task</p>
+            <p class="text-[#ADC6FF]">Clear All</p>
+        </div>
+    </section>
 </body>
 </html>
